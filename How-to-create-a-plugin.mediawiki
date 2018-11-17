@@ -1,16 +1,16 @@
 *To create a plugin for the bot copy the below template
 
- <nowiki>
- import discord
- class default:
-     def setup(minibot):
-         minibot.addCommand("hello", default.helloworld, "Help Description For This Command")
-             minibot.addCommandNoPrefix("hello2", default.helloworld2, "don't use the prefix when saying this command")
-     async def helloworld(minibot, message):
-         await minibot.client.send_message(message.channel, "Hello world")
-     async def helloworldtwo(minibot, message):
-         await minibot.client.send_message(message.channel, "Hello world 2")
-</nowiki>
+ <pre>
+import discord
+class default:
+    def setup(minibot):
+        minibot.addCommand("hello", default.helloworld, "Help Description For This Command")
+            minibot.addCommandNoPrefix("hello2", default.helloworld2, "don't use the prefix when saying this command")
+    async def helloworld(minibot, message):
+        await minibot.client.send_message(message.channel, "Hello world")
+    async def helloworldtwo(minibot, message):
+        await minibot.client.send_message(message.channel, "Hello world 2")
+</pre>
 *Put your code to run when the plugin is activated in setup
 
 minibot.addCommand(command, callback, help) adds a command
