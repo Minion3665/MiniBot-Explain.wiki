@@ -12,19 +12,22 @@ class default:
         await minibot.client.send_message(message.channel, "Hello world 2")
 </pre>
 *Put your code to run when the plugin is activated in setup
-<br/><br/>
+<br/>----<br/>
+====Adding a command====
 <pre>minibot.addCommand(command, callback, help)</pre>
 adds a command
 <br/>Command is what you will need to say to run the callback (for example if the prefix is * then you will need to say *command) 
 <br/>The callback is the function to run.
 <br/>The help is the help message for your command when people run the help command
-<br/><br/>
+<br/>----<br/>
+====Adding a command without a prefix====
 <pre>minibot.addCommandNoPrefix(command, callback, help)</pre>
 adds a command
 <br/>Command is what you will need to say to run the callback (please note that whatever the prefix is you will only need to say the command, for example, if the prefix is * then instead of *command you would need to say command)
 <br/>The callback is the function to run.
 <br/>The help is the help message for your command when people run the help command 
-<br/><br/>
+<br/>----<br/>
+====Naming====
 It is worth noting that your file name should be pluginName.py and your class name should be pluginName. Any other names will result in an error
 
 ~~~~
