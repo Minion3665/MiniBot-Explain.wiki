@@ -1,0 +1,1 @@
+====== MiniBot - Made By Minion3665 - https://discordapp.com/api/oauth2/authorize?client_id=331100539284750336&permissions=8&scope=bot ======
