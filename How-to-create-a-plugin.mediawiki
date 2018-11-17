@@ -21,7 +21,7 @@ The callback is the function to run.
 The help is the help message for your command when people run the help command
 
 minibot.addCommandNoPrefix(command, callback, help)
-works exactly the same as minibot.addCommand but the command will not need to be run with the botwide prefix
+works exactly the same as minibot.addCommand but the command will not need to be run with the botwide prefix, for example, if the prefix is <nowiki>*</nowiki> then instead of <nowiki>*command</nowiki> you would need to say <nowiki>command</nowiki>
 
 It is worth noting that your file name should be pluginName.py and your class name should be pluginName. Any other names will result in an error
 
