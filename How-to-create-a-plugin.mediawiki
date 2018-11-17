@@ -42,7 +42,8 @@ async def callbackFunction(minibot, message):
 </pre>
 Notice that it takes 2 parameters, `minibot` and `message`
 <br/>The parameter `minibot` is the minibot class, for example you could add more commands when someone triggers a command with `minibot.addCommand(command, callback, help)`
-<br/>The following things can be accessed from the minibot class
+<br/>The following things can be accessed from the minibot class:
+<br/>
 : minibot.client - this is the discord client. Read more about the discord client here - https://discordpy.readthedocs.io/en/latest/api.html#client
 : minibot.prefix - access the current botwide prefix
 : minibot.ownerID - get the owner id set, this will allow you to make shutdown functions etc.
