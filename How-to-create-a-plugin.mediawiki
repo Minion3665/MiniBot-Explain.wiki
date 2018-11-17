@@ -1,5 +1,5 @@
 *To create a plugin for the bot copy the below template
-<nowiki>
+ <nowiki>
 import discord
 class default:
     def setup(minibot):
