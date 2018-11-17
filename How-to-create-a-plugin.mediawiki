@@ -1,4 +1,5 @@
 *To create a plugin for the bot copy the below template
+
  <nowiki>
 import discord
 class default:
