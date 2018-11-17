@@ -1,0 +1,3 @@
+Welcome to the MiniBot wiki!
+
+Here we have all the info you need about minibot, for example how to make plugins and add commands.
