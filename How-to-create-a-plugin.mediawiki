@@ -1,6 +1,6 @@
 *To create a plugin for the bot copy the below template
 
- <pre>
+<pre>
 import discord
 class default:
     def setup(minibot):
