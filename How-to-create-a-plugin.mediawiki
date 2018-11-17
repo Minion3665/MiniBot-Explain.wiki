@@ -12,6 +12,7 @@ class default:
     async def helloworldtwo(minibot, message):
         await minibot.client.send_message(message.channel, "Hello world 2")
 </pre>
+*Put your code to run when the plugin is activated in setup
 <br/>
 ----
 <br/>
@@ -35,3 +36,8 @@ adds a command
 <br/>
 ====Naming====
 It is worth noting that your file name should be pluginName.py and your class name should be pluginName. Any other names will result in an error
+<br/>
+----
+<br/>
+====Finishing Up====
+Place your plugin inside the Plugins folder of the bot you wish to add the plugin to then restart the bot.
