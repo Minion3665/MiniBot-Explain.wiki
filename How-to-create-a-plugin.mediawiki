@@ -1,7 +1,6 @@
 *To create a plugin for the bot copy the below template
 
- <nowiki>
-import discord
+ <nowiki>import discord
 class default:
     def setup(minibot):
         minibot.addCommand("hello", default.helloworld, "Help Description For This Command")
