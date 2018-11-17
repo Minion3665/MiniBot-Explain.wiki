@@ -13,14 +13,16 @@ class default:
 </pre>
 *Put your code to run when the plugin is activated in setup
 
+
 <pre>minibot.addCommand(command, callback, help)</pre>
-<br/>adds a command
+adds a command
 <br/>Command is what you will need to say to run the callback (for example if the prefix is * then you will need to say *command) 
 <br/>The callback is the function to run.
 <br/>The help is the help message for your command when people run the help command
 
+
 <pre>minibot.addCommandNoPrefix(command, callback, help)</pre>
-<br/>adds a command
+adds a command
 <br/>Command is what you will need to say to run the callback (please note that whatever the prefix is you will only need to say the command, for example, if the prefix is * then instead of *command you would need to say command)
 <br/>The callback is the function to run.
 <br/>The help is the help message for your command when people run the help command 
