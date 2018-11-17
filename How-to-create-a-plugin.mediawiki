@@ -1,6 +1,6 @@
 *To create a plugin for the bot copy the below template
 
-<pre style="color: red">
+<pre>
 import discord
 class default:
     def setup(minibot):
@@ -13,16 +13,17 @@ class default:
 </pre>
 *Put your code to run when the plugin is activated in setup
 
-minibot.addCommand(command, callback, help) adds a command
+<pre>minibot.addCommand(command, callback, help)</pre>
+<br/>adds a command
+<br/>Command is what you will need to say to run the callback (for example if the prefix is * then you will need to say *command) 
+<br/>The callback is the function to run.
+<br/>The help is the help message for your command when people run the help command
 
-The command is the thing that you will need to say to run the command. 
-
-The callback is the function to run.
-
-The help is the help message for your command when people run the help command
-
-minibot.addCommandNoPrefix(command, callback, help)
-works exactly the same as minibot.addCommand but the command will not need to be run with the botwide prefix, for example, if the prefix is <nowiki>*</nowiki> then instead of <nowiki>*command</nowiki> you would need to say <nowiki>command</nowiki>
+<pre>minibot.addCommandNoPrefix(command, callback, help)</pre>
+<br/>adds a command
+<br/>Command is what you will need to say to run the callback (please note that whatever the prefix is you will only need to say the command, for example, if the prefix is * then instead of *command you would need to say command)
+<br/>The callback is the function to run.
+<br/>The help is the help message for your command when people run the help command 
 
 It is worth noting that your file name should be pluginName.py and your class name should be pluginName. Any other names will result in an error
 
