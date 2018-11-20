@@ -4,7 +4,7 @@
 <pre>
 import discord
 class default:
-    def setup(minibot):
+    async def setup(minibot):
         minibot.addCommand("hello", default.helloworld, "Help Description For This Command")
             minibot.addCommandNoPrefix("hello2", default.helloworld2, "don't use the prefix when saying this command")
     async def helloworld(minibot, message):
@@ -13,6 +13,7 @@ class default:
         await minibot.client.send_message(message.channel, "Hello world 2")
 </pre>
 *Put your code to run when the plugin is activated in setup
+It is asyncronous (so `async def setup()`)
 <br/>
 ----
 <br/>
@@ -40,6 +41,7 @@ Here is an example callback function
 async def callbackFunction(minibot, message):
     pass
 </pre>
+It is asyncronous (so `async def function()`)
 Notice that it takes 2 parameters, `minibot` and `message`
 <br/>The parameter `minibot` is the minibot class, for example you could add more commands when someone triggers a command with `minibot.addCommand(command, callback, help)`
 <br/>The following things can be accessed from the minibot class:
