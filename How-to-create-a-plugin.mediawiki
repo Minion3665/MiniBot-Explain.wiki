@@ -36,7 +36,7 @@ adds a command
 ----
 <br/>
 ====Adding extra help messages====
-Extra help messages are useful when you have a base command for your plugin, for example in the Rock Paper Scissors module (or when you want to screw people over and make them ask, "Why is this command not working?"
+Extra help messages are useful when you have a base command for your plugin, for example in the Rock Paper Scissors module (or when you want to screw people over and make them ask, "Why is this command not working?").
 In the rps module there is a single command, *rps. This command has multiple sub commands, for example *rps help. When you do *help if you want to see both *rps and *rps help listed as commands you will need to add an extra help message, but if you add multiple commands that will be triggered by a single message, both callbacks will be run. The way to get around this is fairly simple, just make another function as below
 <pre>
 async def function():
