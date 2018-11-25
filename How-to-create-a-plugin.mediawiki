@@ -18,20 +18,22 @@ It is asyncronous (so `async def setup()`)
 ----
 <br/>
 ====Adding a command====
-<pre>minibot.addCommand(command, callback, help)</pre>
+<pre>minibot.addCommand(command, callback, help, header)</pre>
 adds a command
 <br/>Command is what you will need to say to run the callback (for example if the prefix is * then you will need to say *command) 
 <br/>The callback is the function to run.
 <br/>The help is the help message for your command when people run the help command
+<br/>The header is an optional header to go above the command in the help message
 <br/>
 ----
 <br/>
 ====Adding a command without a prefix====
-<pre>minibot.addCommandNoPrefix(command, callback, help)</pre>
+<pre>minibot.addCommandNoPrefix(command, callback, help, header)</pre>
 adds a command
 <br/>Command is what you will need to say to run the callback (please note that whatever the prefix is you will only need to say the command, for example, if the prefix is * then instead of *command you would need to say command)
 <br/>The callback is the function to run.
-<br/>The help is the help message for your command when people run the help command 
+<br/>The help is the help message for your command when people run the help command
+<br/>The header is an optional header to go above the command in the help message
 <br/>
 ----
 <br/>
